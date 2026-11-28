@@ -21,7 +21,7 @@ let winningp = [
     [6,7,8]
 ];
 
-const showdraw = (moves) => {
+const showdraw = () => {
     msg.innerText = `Match Draw`;
     winnermsg.classList.remove("hide");
     reset.disabled=true;
