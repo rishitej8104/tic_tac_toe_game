@@ -36,6 +36,7 @@ const showwinner = (winner) => {
 const gamereset = () => {
     turn = false;
     reset.disabled=false;
+    count=0;
     enablebuttons();
     winnermsg.classList.add("hide");
 };
@@ -80,21 +81,22 @@ const checkwinner = () => {
 
         if (p1 !== "" && p2 !== "" && p3 !== "") {
 
-            if (p1 === p2 && p2 === p3 && count>=9) {
+            if (p1 === p2 && p2 === p3) {
 
                 disablebuttons();
                 showwinner(p1);
                 return;
             }
-            if(count==9){
+            
+
+        }
+    }
+    if(count==9){
                  disablebuttons();
                 showdraw();
                 return;
 
             }
-
-        }
-    }
 };
 
 reset.addEventListener("click", gamereset);
